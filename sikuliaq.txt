@@ -1,13 +1,81 @@
-2026/11/28 14:30:02
-currents04skq 6.8.0-41-generic (noble "Ubuntu 24.04.1 LTS")
-no cruise set
-zmq is not enabled. no zmq position.
+2026/11/30 14:30:01
+currents05skq 6.8.0-41-generic (noble "Ubuntu 24.04.1 LTS")
+Current cruise: SKQ2612T     ** is logging **
+
+  wh300  2026/11/30  01:35:48 to 2026/11/30  14:24:54  (5 min. ago)
+  os150nb 2026/11/30  01:59:55 to 2026/11/30  14:24:55  (5 min. ago)
+  os75nb 2026/11/30  01:59:56 to 2026/11/30  14:24:56  (5 min. ago)
+
+approximate lat, lon, depth:   59 32.77897 N  145 39.07176 W   depth=331
+
+link: http://www.google.com/maps/place/59%2032.77897N+145%2039.07176W
+not using zmq publishers, position is from serial GPS
+
+Database time ranges:
 
 
 
 
 
 
+---- heading correction ----
+
+(heading correction from "seapath")
+===========================
+------ seapath statistics ------
+===========================
+mgc1-seapath statistics (comment=same sign as cal/rotate/*ang)
+
+ddrange: 333.0630534 to 333.6009237
+(2026/11/30 01:30:48 to 2026/11/30 14:25:20)
+all seapath messages:  (100%)  were good  [using available QC]
+
+(300sec) ensemble heading corrections:
+   153 out of 153   (100%) were good
+statistics of good data:
+   mean N = 301, stddev N =  0.3
+   min  = -0.21, max = -0.07
+   mean = -0.14, stddev = 0.03
+
+===========================
+------ mgc2 statistics ------
+===========================
+mgc1-mgc2 statistics (comment=same sign as cal/rotate/*ang)
+
+ddrange: 333.0630534 to 333.6009237
+(2026/11/30 01:30:48 to 2026/11/30 14:25:20)
+all mgc2 messages:  (100%)  were good  [QC does not exist for this instrument]
+
+(300sec) ensemble heading corrections:
+   153 out of 153   (100%) were good
+statistics of good data:
+   mean N = 301, stddev N =  0.3
+   min  = -0.05, max = 0.03
+   mean = 0.00, stddev = 0.02
+
+
+=== Sonar Pingtype Summary =====
+
+wh300: Triggering command not found
+wh300 BB:  on
+wh300 BT:      off
+
+os150: Triggering not used (CX0,0)
+os150 BB:       off
+os150 NB:  on
+os150 BT:      off
+
+os75: Triggering not used (CX0,0)
+os75 BB:       off
+os75 NB:  on
+os75 BT:      off
+
+os38: Triggering not used (CX0,0)
+os38 BB:       off
+os38 NB:       off
+os38 BT:      off
+
+===========================
 
 
 using chrony
@@ -15,22 +83,35 @@ using chrony
 MS Name/IP address         Stratum Poll Reach LastRx Last sample               
 ===============================================================================
 ^? shp-ntp-0.sikuliaq.alask>     0  10     0     -     +0ns[   +0ns] +/-    0ns
-^* shp-ntp-0.sikuliaq.alask>     1   6   377     1    +43us[  +55us] +/-  177us
-^- _gateway                      2   6   377    16  +1576us[+1588us] +/-   37ms
+^* shp-ntp-0.sikuliaq.alask>     1   8   377   235  -1043ns[-2144ns] +/-   93us
+^- _gateway                      2   6   377    16   +739us[ +739us] +/-   37ms
 
-Reference ID: 0A010005, Stratum=2, last offset=0.000012, RMS offset=0.000011
+Reference ID: 0A010005, Stratum=2, last offset=-0.000001, RMS offset=0.000007
 ------------------------------------------
 
 
+
+------------- pings per ensemble ----------- 
+os150nb recent ping statistics
+
+(2026/11/30 14:19:54) ens = 300.0 sec, 243 pings, (1.23 sec/ping)
+
+wh300 recent ping statistics
+
+(2026/11/30 14:19:54) ens = 300.0 sec, 375 pings, (0.80 sec/ping)
+
+os75nb recent ping statistics
+
+(2026/11/30 14:19:56) ens = 300.0 sec, 133 pings, (2.26 sec/ping)
 
 
 
 
 ---------- uptime ------------
- 14:30:02 up 41 days, 14:39,  1 user,  load average: 0.00, 0.00, 0.00
+ 14:30:01 up 15 days,  1:26,  2 users,  load average: 1.38, 0.75, 0.49
 ===============================
-figures:  http://currents.soest.hawaii.edu/uhdas_fromships/sikuliaq/figs/
-daily report: http://currents.soest.hawaii.edu/uhdas_fromships/sikuliaq/daily_report/
+figures:  https://currents.soest.hawaii.edu/uhdas_fromships/sikuliaq/figs/
+daily report: https://currents.soest.hawaii.edu/uhdas_fromships/sikuliaq/daily_report/
 
 
 
@@ -39,7 +120,19 @@ daily report: http://currents.soest.hawaii.edu/uhdas_fromships/sikuliaq/daily_re
 
 
 
+Summary of warnings:
+______________________
 
+(1) wordcount of log/*.warn:
+
+      6 /home/adcp/log/3dayplots_wh300.warn
+      6 /home/adcp/log/lastensq_os150nb.warn
+      6 /home/adcp/log/lastensq_os75nb.warn
+      4 /home/adcp/log/lastensq_wh300.warn
+      1 /home/adcp/log/lastfewvec_os150nb.warn
+      1 /home/adcp/log/lastfewvec_os75nb.warn
+      1 /home/adcp/log/lastfewvec_wh300.warn
+      1 /home/adcp/log/quick_os75nb.warn
 
 Figures and files:
 
@@ -50,13 +143,17 @@ Gyro logging and backup:
 
 Checking updating of 5-minute plots:
 age (minutes)          filename
-  547099      /home/adcp/www/figures/ktprof_amp_lastens.png
-  547099      /home/adcp/www/figures/wh300_lastens.png
+       4      /home/adcp/www/figures/os150nb_lastens.png
+       4      /home/adcp/www/figures/os75nb_lastens.png
+       0      /home/adcp/www/figures/ktprof_amp_lastens.png
+       0      /home/adcp/www/figures/wh300_lastens.png
 
 
 Checking updating of hourly plots:
 age (minutes)          filename
-  547099      /home/adcp/www/figures/wh300_ddaycont.png
+       4      /home/adcp/www/figures/wh300_ddaycont.png
+       4      /home/adcp/www/figures/os150nb_ddaycont.png
+       4      /home/adcp/www/figures/os75nb_ddaycont.png
 
 
 

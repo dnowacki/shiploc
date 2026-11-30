@@ -1,14 +1,14 @@
-2026/11/28 14:30:01
+2026/11/30 14:30:01
 currents04ae 6.8.0-31-generic (noble "Ubuntu 24.04.4 LTS")
-Current cruise: Pierside_PostAE2630     ** is logging **
+Current cruise: AE2631     ** is logging **
 
-  sv300  2026/11/24  18:57:29 to 2026/11/28  14:29:30  (0 min. ago)
-  os75bb 2026/11/24  19:00:29 to 2026/11/28  14:25:29  (4 min. ago)
-  os75nb 2026/11/24  19:00:29 to 2026/11/28  14:25:29  (4 min. ago)
+  sv300  2026/11/30  11:55:34 to 2026/11/30  14:29:34  (0 min. ago)
+  os75bb 2026/11/30  11:58:35 to 2026/11/30  14:28:33  (1 min. ago)
+  os75nb 2026/11/30  11:58:35 to 2026/11/30  14:28:33  (1 min. ago)
 
-approximate lat, lon, depth:   32 22.20310 N   64 41.75765 W   depth=-6
+approximate lat, lon, depth:   32 7.93992 N   64 35.88607 W   depth=3276
 
-link: http://www.google.com/maps/place/32%2022.20310N+64%2041.75765W
+link: http://www.google.com/maps/place/32%207.93992N+64%2035.88607W
 not using zmq publishers, position is from serial GPS
 
 Database time ranges:
@@ -26,16 +26,16 @@ Database time ranges:
 ===========================
 hydrins-abxtwo statistics (comment=same sign as cal/rotate/*ang)
 
-ddrange: 330.6018634 to 331.6018519
-(2026/11/27 14:26:41 to 2026/11/28 14:26:40)
+ddrange: 333.4955324 to 333.6002546
+(2026/11/30 11:53:34 to 2026/11/30 14:24:22)
 all abxtwo messages:  (100%)  were good  [using available QC]
 
 (300sec) ensemble heading corrections:
-   287 out of 287   (100%) were good
+   30 out of 30   (100%) were good
 statistics of good data:
-   mean N = 301, stddev N =  0.3
-   min  = 0.62, max = 1.01
-   mean = 0.77, stddev = 0.05
+   mean N = 301, stddev N =  0.4
+   min  = 0.42, max = 0.84
+   mean = 0.78, stddev = 0.08
 
 
 === Sonar Pingtype Summary =====
@@ -57,10 +57,10 @@ using chrony
 ---------- chronyc tracking ------------
 MS Name/IP address         Stratum Poll Reach LastRx Last sample               
 ===============================================================================
-^* 192.168.51.9                  1  10   377    87    +68us[  +67us] +/-   91us
-^+ 192.168.50.9                  1  10   377   156   -243ns[ -614ns] +/-  133us
+^* 192.168.51.9                  1  10   377   976    +19us[  +30us] +/-   46us
+^+ 192.168.50.9                  1  10   377   108    -16us[  -16us] +/-  105us
 
-Reference ID: C0A83309, Stratum=2, last offset=-0.000000, RMS offset=0.000002
+Reference ID: C0A83309, Stratum=2, last offset=0.000011, RMS offset=0.000017
 ------------------------------------------
 
 
@@ -68,21 +68,21 @@ Reference ID: C0A83309, Stratum=2, last offset=-0.000000, RMS offset=0.000002
 ------------- pings per ensemble ----------- 
 os75nb recent ping statistics
 
-(2026/11/28 14:20:31) ens = 300.0 sec, 74 pings, (4.05 sec/ping)
+(2026/11/30 14:23:36) ens = 300.0 sec, 74 pings, (4.05 sec/ping)
 
 os75bb recent ping statistics
 
-(2026/11/28 14:20:31) ens = 300.0 sec, 74 pings, (4.05 sec/ping)
+(2026/11/30 14:23:36) ens = 300.0 sec, 74 pings, (4.05 sec/ping)
 
 sv300 recent ping statistics
 
-(2026/11/28 14:27:30) ens = 120.0 sec, 150 pings, (0.80 sec/ping)
+(2026/11/30 14:27:34) ens = 120.0 sec, 150 pings, (0.80 sec/ping)
 
 
 
 
 ---------- uptime ------------
- 14:30:03 up 58 days, 16:28,  3 users,  load average: 0.99, 0.73, 0.60
+ 14:30:03 up 60 days, 16:28,  3 users,  load average: 1.43, 0.84, 0.60
 ===============================
 figures:  https://currents.soest.hawaii.edu/uhdas_fromships/atl_explorer/figs/
 daily report: https://currents.soest.hawaii.edu/uhdas_fromships/atl_explorer/daily_report/
@@ -99,12 +99,17 @@ ______________________
 
 (1) wordcount of log/*.warn:
 
-      522 /home/adcp/log/3dayplots_os75bb.warn
-      880 /home/adcp/log/3dayplots_os75bb.warn.2026-11-27
-      522 /home/adcp/log/3dayplots_os75nb.warn
-      880 /home/adcp/log/3dayplots_os75nb.warn.2026-11-27
-      522 /home/adcp/log/3dayplots_sv300.warn
-      874 /home/adcp/log/3dayplots_sv300.warn.2026-11-27
+      507 /home/adcp/log/3dayplots_os75bb.warn
+      864 /home/adcp/log/3dayplots_os75bb.warn.2026-11-29
+      507 /home/adcp/log/3dayplots_os75nb.warn
+      864 /home/adcp/log/3dayplots_os75nb.warn.2026-11-29
+      514 /home/adcp/log/3dayplots_sv300.warn
+      876 /home/adcp/log/3dayplots_sv300.warn.2026-11-29
+      1 /home/adcp/log/lastfewvec_os75bb.warn
+      1 /home/adcp/log/lastfewvec_os75nb.warn
+      1 /home/adcp/log/lastfewvec_sv300.warn
+      1 /home/adcp/log/quick_os75bb.warn
+      1 /home/adcp/log/quick_os75nb.warn
 
 Figures and files:
 
@@ -115,17 +120,17 @@ Gyro logging and backup:
 
 Checking updating of 5-minute plots:
 age (minutes)          filename
-       4      /home/adcp/www/figures/os75nb_lastens.png
-       3      /home/adcp/www/figures/os75bb_lastens.png
+       1      /home/adcp/www/figures/os75bb_lastens.png
+       1      /home/adcp/www/figures/os75nb_lastens.png
        0      /home/adcp/www/figures/sv300_lastens.png
        0      /home/adcp/www/figures/ktprof_amp_lastens.png
 
 
 Checking updating of hourly plots:
 age (minutes)          filename
-       4      /home/adcp/www/figures/os75bb_ddaycont.png
-       4      /home/adcp/www/figures/os75nb_ddaycont.png
-       3      /home/adcp/www/figures/sv300_ddaycont.png
+       1      /home/adcp/www/figures/sv300_ddaycont.png
+       1      /home/adcp/www/figures/os75bb_ddaycont.png
+       1      /home/adcp/www/figures/os75nb_ddaycont.png
 
 
 
