@@ -1,86 +1,37 @@
-2026/12/04 14:30:02
-currents03km 5.15.0-25-generic (jammy "Ubuntu 22.04.4 LTS")
-Current cruise: km2615     ** is logging **
+2026/12/05 14:30:01
+currents04km 7.0.0-14-generic (resolute "Ubuntu 26.04 LTS")
+Current cruise: km2615  *** not logging ***
 
-  wh300  2026/12/02  01:37:22 to 2026/12/04  14:27:58  (2 min. ago)
-  os38bb 2026/12/02  01:40:21 to 2026/12/04  14:25:26  (4 min. ago)
-  os38nb 2026/12/02  01:40:21 to 2026/12/04  14:25:26  (4 min. ago)
+ wh300 -- no data yet
+ os38bb -- no data yet
+ os38nb -- no data yet
 
-approximate lat, lon, depth:   22 45.00957 N  157 59.98341 W   depth=4705
-
-link: http://www.google.com/maps/place/22%2045.00957N+157%2059.98341W
-not using zmq publishers, position is from serial GPS
-
-Database time ranges:
-NOTE: This is the _primary_ computer
+No position is available.
 
 
 
 
 
----- heading correction ----
-
-(heading correction from "posmv")
-===========================
------- posmv statistics ------
-===========================
-gyro-posmv statistics (comment=same sign as cal/rotate/*ang) (acc_heading_cutoff is 0.015)
-
-ddrange: 336.5940175 to 337.5940109
-(2026/12/03 14:15:23 to 2026/12/04 14:15:23)
-all posmv messages:  (100%)  were good  [using available QC]
-
-(300sec) ensemble heading corrections:
-   288 out of 288   (100%) were good
-statistics of good data:
-   mean N = 601, stddev N =  2.3
-   min  = -2.12, max = 0.21
-   mean = -0.72, stddev = 0.47
 
 
-=== Sonar Pingtype Summary =====
-
-wh300: Triggering command not found
-wh300 BB:  on
-wh300 BT:      off
-
-os38: Triggering not used (CX0,0)
-os38 BB:  on
-os38 NB:  on
-os38 BT:      off
-
-===========================
 
 
 using chrony
 ---------- chronyc tracking ------------
 MS Name/IP address         Stratum Poll Reach LastRx Last sample               
 ===============================================================================
-^* kmroute.km                    3   8   377    33    -13us[  -15us] +/-   56ms
+^* kmroute.km                    3  10   377   706    +73us[  +81us] +/-   60ms
 
-Reference ID: 0A009601, Stratum=4, last offset=-0.000001, RMS offset=0.000022
+Reference ID: 0A009601, Stratum=4, last offset=0.000009, RMS offset=0.000005
 ------------------------------------------
 
 
-
-------------- pings per ensemble ----------- 
-os38nb recent ping statistics
-
-(2026/12/04 14:20:26) ens = 300.0 sec, 50 pings, (6.00 sec/ping)
-
-wh300 recent ping statistics
-
-(2026/12/04 14:25:58) ens = 120.0 sec, 150 pings, (0.80 sec/ping)
-
-os38bb recent ping statistics
-
-(2026/12/04 14:20:26) ens = 300.0 sec, 50 pings, (6.00 sec/ping)
 
 
 
 
 ---------- uptime ------------
- 14:30:03 up 34 days, 18:36,  1 user,  load average: 0.17, 0.31, 0.37
+ 14:30:02 up 1 day, 12:34,  1 user,  load average: 0.32, 0.07, 0.02
 ===============================
 figures:  https://currents.soest.hawaii.edu/uhdas_fromships/kilomoana/figs/
 daily report: https://currents.soest.hawaii.edu/uhdas_fromships/kilomoana/daily_report/
@@ -96,18 +47,8 @@ https://currents.soest.hawaii.edu/uhdas_fromships/kilomoana/daily_report/posmv_q
 Summary of warnings:
 ______________________
 
-(1) wordcount of log/*.warn:
-
-      3 /home/adcp/log/DAS_while_cruise.warn
-      8 /home/adcp/log/DAS_while_logging.warn
-(2) rbin warnings:
- 
-posmv gps 176345    0.50    0.00      48.3       1    36    35     0     0
-posmv gps 176345    0.50    0.00      48.3       1    36    35     0     0
-posmv pmv 176344    0.50    0.00      48.3       1   265    34     0     0
-posmv pmv 176344    0.50    0.00      48.3       1   265    34     0     0
-gyro hdg  88188    1.00    0.00      48.8       1    32    31     0     0
-gyro hdg  88188    1.00    0.00      48.8       1    32    31     0     0
+(1) EDAC memory warnings:
+     4 EDAC (memory) errors in last 2 /var/log/syslog
 
 Figures and files:
 
@@ -118,17 +59,10 @@ Gyro logging and backup:
 
 Checking updating of 5-minute plots:
 age (minutes)          filename
-       4      /home/adcp/www/figures/os38bb_lastens.png
-       4      /home/adcp/www/figures/os38nb_lastens.png
-       1      /home/adcp/www/figures/wh300_lastens.png
-       1      /home/adcp/www/figures/ktprof_amp_lastens.png
 
 
 Checking updating of hourly plots:
 age (minutes)          filename
-       4      /home/adcp/www/figures/wh300_ddaycont.png
-       4      /home/adcp/www/figures/os38bb_ddaycont.png
-       4      /home/adcp/www/figures/os38nb_ddaycont.png
 
 
 

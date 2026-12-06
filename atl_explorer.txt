@@ -1,32 +1,88 @@
-2026/12/04 19:47:34
+2026/12/05 14:30:01
 currents04ae 6.8.0-31-generic (noble "Ubuntu 24.04.4 LTS")
-no cruise set
-zmq is not enabled. no zmq position.
+Current cruise: Pierside_PostAE2631     ** is logging **
+
+  sv300  2026/12/04  19:52:30 to 2026/12/05  14:28:31  (1 min. ago)
+  os75bb 2026/12/04  19:55:31 to 2026/12/05  14:25:33  (4 min. ago)
+  os75nb 2026/12/04  19:55:31 to 2026/12/05  14:25:33  (4 min. ago)
+
+approximate lat, lon, depth:   32 22.20321 N   64 41.75747 W   depth=-6
+
+link: http://www.google.com/maps/place/32%2022.20321N+64%2041.75747W
+not using zmq publishers, position is from serial GPS
+
+Database time ranges:
 
 
 
 
 
 
+---- heading correction ----
+
+(heading correction from "abxtwo")
+===========================
+------ abxtwo statistics ------
+===========================
+hydrins-abxtwo statistics (comment=same sign as cal/rotate/*ang)
+
+ddrange: 337.8267477 to 338.5983681
+(2026/12/04 19:50:31 to 2026/12/05 14:21:39)
+all abxtwo messages:  (100%)  were good  [using available QC]
+
+(300sec) ensemble heading corrections:
+   222 out of 222   (100%) were good
+statistics of good data:
+   mean N = 301, stddev N =  0.3
+   min  = 0.61, max = 1.12
+   mean = 0.77, stddev = 0.06
+
+
+=== Sonar Pingtype Summary =====
+
+sv300: Triggering command not found
+sv300 BB:  on
+sv300 NB:  on
+sv300 BT:      off
+
+os75: Triggering not used (CX0,0)
+os75 BB:  on
+os75 NB:  on
+os75 BT:      off
+
+===========================
 
 
 using chrony
 ---------- chronyc tracking ------------
 MS Name/IP address         Stratum Poll Reach LastRx Last sample               
 ===============================================================================
-^* 192.168.51.9                  1   9   377   395    +83us[  +80us] +/-  124us
-^+ 192.168.50.9                  1  10   377   555    -13us[  -16us] +/-  125us
+^* 192.168.51.9                  1   8   377   144    +77us[  +79us] +/-  114us
+^+ 192.168.50.9                  1  10   377   737  -8053ns[+1986ns] +/-  121us
 
-Reference ID: C0A83309, Stratum=2, last offset=-0.000003, RMS offset=0.000016
+Reference ID: C0A83309, Stratum=2, last offset=0.000002, RMS offset=0.000003
 ------------------------------------------
 
 
+
+------------- pings per ensemble ----------- 
+os75nb recent ping statistics
+
+(2026/12/05 14:20:32) ens = 300.0 sec, 73 pings, (4.11 sec/ping)
+
+os75bb recent ping statistics
+
+(2026/12/05 14:20:32) ens = 300.0 sec, 73 pings, (4.11 sec/ping)
+
+sv300 recent ping statistics
+
+(2026/12/05 14:26:31) ens = 120.0 sec, 150 pings, (0.80 sec/ping)
 
 
 
 
 ---------- uptime ------------
- 19:47:35 up 64 days, 21:45,  3 users,  load average: 0.85, 0.47, 0.43
+ 14:30:03 up 65 days, 16:28,  3 users,  load average: 0.32, 0.41, 0.44
 ===============================
 figures:  https://currents.soest.hawaii.edu/uhdas_fromships/atl_explorer/figs/
 daily report: https://currents.soest.hawaii.edu/uhdas_fromships/atl_explorer/daily_report/
@@ -43,12 +99,18 @@ ______________________
 
 (1) wordcount of log/*.warn:
 
-      711 /home/adcp/log/3dayplots_os75bb.warn
-      864 /home/adcp/log/3dayplots_os75bb.warn.2026-12-03
-      711 /home/adcp/log/3dayplots_os75nb.warn
-      864 /home/adcp/log/3dayplots_os75nb.warn.2026-12-03
-      711 /home/adcp/log/3dayplots_sv300.warn
-      864 /home/adcp/log/3dayplots_sv300.warn.2026-12-03
+      522 /home/adcp/log/3dayplots_os75bb.warn
+      849 /home/adcp/log/3dayplots_os75bb.warn.2026-12-04
+      522 /home/adcp/log/3dayplots_os75nb.warn
+      849 /home/adcp/log/3dayplots_os75nb.warn.2026-12-04
+      578 /home/adcp/log/3dayplots_sv300.warn
+      1027 /home/adcp/log/3dayplots_sv300.warn.2026-12-04
+      1 /home/adcp/log/lastfewvec_os75bb.warn
+      1 /home/adcp/log/lastfewvec_os75nb.warn
+      1 /home/adcp/log/lastfewvec_sv300.warn
+      2 /home/adcp/log/quick_os75bb.warn
+      2 /home/adcp/log/quick_os75nb.warn
+      1 /home/adcp/log/quick_sv300.warn
 
 Figures and files:
 
@@ -59,23 +121,18 @@ Gyro logging and backup:
 
 Checking updating of 5-minute plots:
 age (minutes)          filename
-       0      /home/adcp/www/figures/os75nb_lastens.png
-       0      /home/adcp/www/figures/os75bb_lastens.png
-       0      /home/adcp/www/figures/sv300_lastens.png
-       0      /home/adcp/www/figures/ktprof_amp_lastens.png
+       4      /home/adcp/www/figures/os75bb_lastens.png
+       4      /home/adcp/www/figures/os75nb_lastens.png
+       1      /home/adcp/www/figures/sv300_lastens.png
+       1      /home/adcp/www/figures/ktprof_amp_lastens.png
 
 
 Checking updating of hourly plots:
 age (minutes)          filename
-       0      /home/adcp/www/figures/os75nb_ddaycont.png
-       0      /home/adcp/www/figures/sv300_ddaycont.png
-       0      /home/adcp/www/figures/os75bb_ddaycont.png
+       4      /home/adcp/www/figures/sv300_ddaycont.png
+       4      /home/adcp/www/figures/os75bb_ddaycont.png
+       4      /home/adcp/www/figures/os75nb_ddaycont.png
 
-
-
-
--------------------
-cruise ended
 
 
 local_status_mailto:
