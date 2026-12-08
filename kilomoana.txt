@@ -1,18 +1,18 @@
-2026/12/07 14:30:02
-currents03km 5.15.0-25-generic (jammy "Ubuntu 22.04.4 LTS")
-Current cruise: km2615-post     ** is logging **
+2026/12/08 14:30:02
+currents04km 7.0.0-14-generic (resolute "Ubuntu 26.04 LTS")
+Current cruise: km2615-post-01     ** is logging **
 
-  wh300  2026/12/05  17:19:07 to 2026/12/07  14:29:07  (0 min. ago)
-  os38bb 2026/12/05  17:22:07 to 2026/12/07  14:27:12  (2 min. ago)
-  os38nb 2026/12/05  17:22:07 to 2026/12/07  14:27:12  (2 min. ago)
+  wh300  2026/12/08  01:03:50 to 2026/12/08  14:28:22  (1 min. ago)
+  os38bb 2026/12/08  01:06:50 to 2026/12/08  14:26:26  (3 min. ago)
+  os38nb 2026/12/08  01:06:50 to 2026/12/08  14:26:26  (3 min. ago)
 
-approximate lat, lon, depth:   21 18.90811 N  157 52.64453 W   depth=-2
+approximate lat, lon, depth:   21 18.90802 N  157 52.64427 W   depth=-2
 
-link: http://www.google.com/maps/place/21%2018.90811N+157%2052.64453W
+link: http://www.google.com/maps/place/21%2018.90802N+157%2052.64427W
 not using zmq publishers, position is from serial GPS
 
 Database time ranges:
-NOTE: This is the _primary_ computer
+
 
 
 
@@ -26,16 +26,16 @@ NOTE: This is the _primary_ computer
 ===========================
 gyro-posmv statistics (comment=same sign as cal/rotate/*ang) (acc_heading_cutoff is 0.015)
 
-ddrange: 339.5955727 to 340.5955669
-(2026/12/06 14:17:37 to 2026/12/07 14:17:37)
-all posmv messages:  (99%)  were good  [using available QC]
+ddrange: 341.0429556 to 341.5984835
+(2026/12/08 01:01:51 to 2026/12/08 14:21:49)
+all posmv messages:  (93%)  were good  [using available QC]
 
 (300sec) ensemble heading corrections:
-   288 out of 288   (100%) were good
+   158 out of 158   (100%) were good
 statistics of good data:
    mean N = 601, stddev N =  0.6
-   min  = -1.10, max = -0.52
-   mean = -0.70, stddev = 0.11
+   min  = -0.88, max = -0.41
+   mean = -0.60, stddev = 0.10
 
 
 === Sonar Pingtype Summary =====
@@ -56,31 +56,31 @@ using chrony
 ---------- chronyc tracking ------------
 MS Name/IP address         Stratum Poll Reach LastRx Last sample               
 ===============================================================================
-^* kmroute.km                    2   7   377    47    +24us[  -44us] +/-   53ms
+^* kmroute.km                    2   8   377   106    +38us[  +40us] +/-   53ms
 
-Reference ID: 0A009601, Stratum=3, last offset=-0.000069, RMS offset=0.000083
+Reference ID: 0A009601, Stratum=3, last offset=0.000002, RMS offset=0.000016
 ------------------------------------------
 
 
 
 ------------- pings per ensemble ----------- 
-os38nb recent ping statistics
-
-(2026/12/07 14:22:12) ens = 300.0 sec, 50 pings, (6.00 sec/ping)
-
 wh300 recent ping statistics
 
-(2026/12/07 14:27:07) ens = 120.0 sec, 150 pings, (0.80 sec/ping)
+(2026/12/08 14:26:22) ens = 120.0 sec, 150 pings, (0.80 sec/ping)
+
+os38nb recent ping statistics
+
+(2026/12/08 14:21:26) ens = 300.0 sec, 50 pings, (6.00 sec/ping)
 
 os38bb recent ping statistics
 
-(2026/12/07 14:22:12) ens = 300.0 sec, 50 pings, (6.00 sec/ping)
+(2026/12/08 14:21:26) ens = 300.0 sec, 50 pings, (6.00 sec/ping)
 
 
 
 
 ---------- uptime ------------
- 14:30:03 up 37 days, 18:36,  1 user,  load average: 0.28, 0.31, 0.30
+ 14:30:03 up 12:56,  1 user,  load average: 0.05, 0.22, 0.30
 ===============================
 figures:  https://currents.soest.hawaii.edu/uhdas_fromships/kilomoana/figs/
 daily report: https://currents.soest.hawaii.edu/uhdas_fromships/kilomoana/daily_report/
@@ -96,10 +96,31 @@ https://currents.soest.hawaii.edu/uhdas_fromships/kilomoana/daily_report/posmv_q
 Summary of warnings:
 ______________________
 
-(1) wordcount of log/*.warn:
+(1) EDAC memory warnings:
+     5 EDAC (memory) errors in last 2 /var/log/syslog
+(2) wordcount of log/*.warn:
 
-      24 /home/adcp/log/3dayplots_os38nb.warn
-      1 /home/adcp/log/DAS_while_logging.warn
+      6 /home/adcp/log/3dayplots_os38bb.warn
+      10 /home/adcp/log/3dayplots_wh300.warn
+      7 /home/adcp/log/DAS_while_logging.warn
+      4 /home/adcp/log/DAS_while_logging.warn.2026-12-07
+      51 /home/adcp/log/hcorrstats_posmv.warn
+      1 /home/adcp/log/lastfewvec_os38bb.warn
+      1 /home/adcp/log/lastfewvec_os38nb.warn
+      1 /home/adcp/log/lastfewvec_wh300.warn
+      1 /home/adcp/log/quick_os38bb.warn
+      1 /home/adcp/log/quick_os38nb.warn
+      4 /home/adcp/log/web_speedlog.warn
+(3) rbin warnings:
+ 
+trimble gps  48296    1.00  -3097.01       1.1       0     1     1     0     1
+posmv gps  96589    0.50  -3097.01       0.5       0     1     1     0     1
+posmv pmv  96588    0.50  -3096.50       0.5       0     1     1     0     1
+gyro hdg  48295    1.01  -3096.00       1.0       0     1     1     0     1
+(4) timestamp warnings:
+jumps forward: 1   jumps back: 0
+max forward 0 seconds at dday 341.042955
+
 
 Figures and files:
 
@@ -110,17 +131,17 @@ Gyro logging and backup:
 
 Checking updating of 5-minute plots:
 age (minutes)          filename
-       2      /home/adcp/www/figures/os38bb_lastens.png
-       2      /home/adcp/www/figures/os38nb_lastens.png
-       0      /home/adcp/www/figures/wh300_lastens.png
-       0      /home/adcp/www/figures/ktprof_amp_lastens.png
+       3      /home/adcp/www/figures/os38bb_lastens.png
+       3      /home/adcp/www/figures/os38nb_lastens.png
+       1      /home/adcp/www/figures/wh300_lastens.png
+       1      /home/adcp/www/figures/ktprof_amp_lastens.png
 
 
 Checking updating of hourly plots:
 age (minutes)          filename
-       2      /home/adcp/www/figures/wh300_ddaycont.png
-       2      /home/adcp/www/figures/os38bb_ddaycont.png
-       2      /home/adcp/www/figures/os38nb_ddaycont.png
+       3      /home/adcp/www/figures/wh300_ddaycont.png
+       3      /home/adcp/www/figures/os38bb_ddaycont.png
+       3      /home/adcp/www/figures/os38nb_ddaycont.png
 
 
 

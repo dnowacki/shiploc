@@ -1,39 +1,118 @@
-2026/12/07 14:30:01
+2026/12/08 14:30:02
 arcurrents04 6.2.0-34-generic (jammy "Ubuntu 22.04.4 LTS")
-Current cruise: ar105-03  *** not logging ***
+Current cruise: ar105-03     ** is logging **
 
-  wh300  2026/11/28  15:04:20 to 2026/11/29  15:34:19  (11455 min. ago)  8.0 days
-  os38nb 2026/11/28  15:07:19 to 2026/11/29  15:32:20  (11457 min. ago)  8.0 days
+  wh300  2026/11/28  15:04:20 to 2026/12/08  14:28:39  (1 min. ago)
+  os38nb 2026/11/28  15:07:19 to 2026/12/08  14:26:40  (3 min. ago)
 
-approximate lat, lon, depth:   46 52.53768 N   85 13.60483 W   depth=-157
+approximate lat, lon, depth:   41 29.65096 N   69 33.91710 W   depth=34
 
-link: http://www.google.com/maps/place/46%2052.53768N+85%2013.60483W
+link: http://www.google.com/maps/place/41%2029.65096N+69%2033.91710W
 not using zmq publishers, position is from serial GPS
 
+Database time ranges:
 
 
 
 
 
 
+---- heading correction ----
+
+(heading correction from "seapath_udp")
+===========================
+------ seapath_udp statistics ------
+===========================
+gyro-seapath_udp statistics (comment=same sign as cal/rotate/*ang)
+
+ddrange: 340.9421211 to 341.5985563
+(2026/12/07 22:36:39 to 2026/12/08 14:21:55)
+all seapath_udp messages:  (100%)  were good  [using available QC]
+
+(300sec) ensemble heading corrections:
+   189 out of 189   (100%) were good
+statistics of good data:
+   mean N = 301, stddev N =  0.2
+   min  = -3.06, max = 8.37
+   mean = 1.04, stddev = 2.84
+
+===========================
+------ posmv statistics ------
+===========================
+gyro-posmv statistics (comment=same sign as cal/rotate/*ang) (acc_heading_cutoff is 0.016)
+
+ddrange: 340.9421211 to 341.5985678
+(2026/12/07 22:36:39 to 2026/12/08 14:21:56)
+all posmv messages:  (100%)  were good  [using available QC]
+
+(300sec) ensemble heading corrections:
+   189 out of 189   (100%) were good
+statistics of good data:
+   mean N = 301, stddev N =  0.3
+   min  = -3.02, max = 8.38
+   mean = 1.06, stddev = 2.86
+
+===========================
+------ gyro2 statistics ------
+===========================
+gyro-gyro2 statistics (comment=same sign as cal/rotate/*ang)
+
+ddrange: 340.9421211 to 341.5985794
+(2026/12/07 22:36:39 to 2026/12/08 14:21:57)
+all gyro2 messages:  (100%)  were good  [QC does not exist for this instrument]
+
+(300sec) ensemble heading corrections:
+   189 out of 189   (100%) were good
+statistics of good data:
+   mean N = 301, stddev N =  0.2
+   min  = -3.84, max = 7.32
+   mean = 0.21, stddev = 2.75
+
+
+=== Sonar Pingtype Summary =====
+
+wh300: Triggering command not found
+wh300 BB:  on
+wh300 BT:      off
+
+os150: Triggering not used (CX0,0)
+os150 BB:       off
+os150 NB:       off
+os150 BT:      off
+
+os38: Triggering not used (CX0,0)
+os38 BB:       off
+os38 NB:  on
+os38 BT:      off
+
+===========================
 
 
 using chrony
 ---------- chronyc tracking ------------
 MS Name/IP address         Stratum Poll Reach LastRx Last sample               
 ===============================================================================
-^* time.armstrong.whoi.edu       1   6   377    35  +4663ns[+4446ns] +/-   62us
+^* time.armstrong.whoi.edu       1   7   377    78    +32us[  +32us] +/-   68us
 
-Reference ID: 0A00A11E, Stratum=2, last offset=-0.000000, RMS offset=0.000002
+Reference ID: 0A00A11E, Stratum=2, last offset=-0.000000, RMS offset=0.000004
 ------------------------------------------
 
 
+
+------------- pings per ensemble ----------- 
+os38nb recent ping statistics
+
+(2026/12/08 14:21:40) ens = 300.0 sec, 100 pings, (3.00 sec/ping)
+
+wh300 recent ping statistics
+
+(2026/12/08 14:26:39) ens = 120.0 sec, 120 pings, (1.00 sec/ping)
 
 
 
 
 ---------- uptime ------------
- 14:30:01 up 211 days,  9:41,  1 user,  load average: 0.00, 0.00, 0.00
+ 14:30:03 up 212 days,  9:41,  1 user,  load average: 0.15, 0.28, 0.30
 ===============================
 figures:  https://currents.soest.hawaii.edu/uhdas_fromships/armstrong/figs/
 daily report: https://currents.soest.hawaii.edu/uhdas_fromships/armstrong/daily_report/
@@ -45,7 +124,17 @@ daily report: https://currents.soest.hawaii.edu/uhdas_fromships/armstrong/daily_
 
 
 
+Summary of warnings:
+______________________
 
+(1) wordcount of log/*.warn:
+
+      522 /home/adcp/log/3dayplots_os38nb.warn
+      98 /home/adcp/log/3dayplots_os38nb.warn.2026-12-07
+      522 /home/adcp/log/3dayplots_wh300.warn
+      39 /home/adcp/log/3dayplots_wh300.warn.2026-12-07
+      1 /home/adcp/log/lastfewvec_os38nb.warn
+      1 /home/adcp/log/lastfewvec_wh300.warn
 
 Figures and files:
 
@@ -56,15 +145,15 @@ Gyro logging and backup:
 
 Checking updating of 5-minute plots:
 age (minutes)          filename
-   11455      /home/adcp/www/figures/ktprof_amp_lastens.png
-   11455      /home/adcp/www/figures/wh300_lastens.png
-   11455      /home/adcp/www/figures/os38nb_lastens.png
+       3      /home/adcp/www/figures/os38nb_lastens.png
+       1      /home/adcp/www/figures/ktprof_amp_lastens.png
+       1      /home/adcp/www/figures/wh300_lastens.png
 
 
 Checking updating of hourly plots:
 age (minutes)          filename
-   11455      /home/adcp/www/figures/os38nb_ddaycont.png
-   11455      /home/adcp/www/figures/wh300_ddaycont.png
+       3      /home/adcp/www/figures/wh300_ddaycont.png
+       3      /home/adcp/www/figures/os38nb_ddaycont.png
 
 
 
