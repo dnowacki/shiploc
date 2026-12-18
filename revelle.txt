@@ -1,4 +1,4 @@
-2026/12/16 14:15:01
+2026/12/17 14:15:01
 rr-currents 5.15.0-92-generic (jammy "Ubuntu 22.04.4 LTS")
 no cruise set
 zmq is not enabled. no zmq position.
@@ -13,9 +13,9 @@ NOTE: This is the _primary_ computer
      remote           refid      st t when poll reach   delay   offset  jitter
 ==============================================================================
  rr-ntp-pool.ucs .POOL.          16 p    -   64    0    0.000   +0.000   0.000
-*rr-ntp-pool.ucs .PPS.            1 u   61 1024  377    0.236   +0.058   0.266
-+rr-ntp-pool.ucs .GPS.            1 u  537 1024  377    1.208   -0.490   0.309
-+rr-ntp-pool.ucs .PPS.            1 u  590 1024  377    0.251   -0.007   0.356
+*rr-seapath-mgc. .PPS.            1 u    2 1024  377    0.229   +0.149   0.045
++rr-ptp01-das.uc .GPS.            1 u  400 1024  377    1.288   -0.372   0.295
++rr-ntp-pool.ucs .PPS.            1 u  282 1024  377    0.240   +0.170   0.077
 ------------------------------------------
 
 
@@ -23,7 +23,7 @@ NOTE: This is the _primary_ computer
 
 
 ---------- uptime ------------
- 14:15:02 up 9 days,  6:38,  1 user,  load average: 0.07, 0.05, 0.04
+ 14:15:02 up 10 days,  6:38,  1 user,  load average: 0.12, 0.09, 0.08
 ===============================
 figures:  https://currents.soest.hawaii.edu/uhdas_fromships/revelle/figs/
 daily report: https://currents.soest.hawaii.edu/uhdas_fromships/revelle/daily_report/
@@ -40,10 +40,6 @@ ______________________
 
 (1) EDAC memory warnings:
      2 EDAC (memory) errors in last 2 /var/log/syslog
-(2) wordcount of log/*.warn:
-
-      609 /home/adcp/log/3dayplots_os150nb.warn
-      609 /home/adcp/log/3dayplots_os75nb.warn
 
 Figures and files:
 
@@ -54,15 +50,15 @@ Gyro logging and backup:
 
 Checking updating of 5-minute plots:
 age (minutes)          filename
-    1279      /home/adcp/www/figures/os75nb_lastens.png
-    1279      /home/adcp/www/figures/ktprof_amp_lastens.png
-    1279      /home/adcp/www/figures/os150nb_lastens.png
+    2719      /home/adcp/www/figures/os75nb_lastens.png
+    2719      /home/adcp/www/figures/ktprof_amp_lastens.png
+    2719      /home/adcp/www/figures/os150nb_lastens.png
 
 
 Checking updating of hourly plots:
 age (minutes)          filename
-    1279      /home/adcp/www/figures/os75nb_ddaycont.png
-    1279      /home/adcp/www/figures/os150nb_ddaycont.png
+    2719      /home/adcp/www/figures/os75nb_ddaycont.png
+    2719      /home/adcp/www/figures/os150nb_ddaycont.png
 
 
 
