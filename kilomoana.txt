@@ -1,86 +1,30 @@
-2026/12/17 14:30:01
-currents04km 7.0.0-14-generic (resolute "Ubuntu 26.04 LTS")
-Current cruise: km2615-post-02     ** is logging **
-
-  wh300  2026/12/12  03:12:55 to 2026/12/17  14:28:54  (1 min. ago)
-  os38bb 2026/12/12  03:15:55 to 2026/12/17  14:25:57  (4 min. ago)
-  os38nb 2026/12/12  03:15:55 to 2026/12/17  14:25:57  (4 min. ago)
-
-approximate lat, lon, depth:   21 18.90815 N  157 52.64489 W   depth=-2
-
-link: http://www.google.com/maps/place/21%2018.90815N+157%2052.64489W
-not using zmq publishers, position is from serial GPS
-
-Database time ranges:
+2026/12/18 14:30:02
+currents03km 5.15.0-25-generic (jammy "Ubuntu 22.04.4 LTS")
+no cruise set
+zmq is not enabled. no zmq position.
+NOTE: This is the _primary_ computer
 
 
 
 
 
-
----- heading correction ----
-
-(heading correction from "posmv")
-===========================
------- posmv statistics ------
-===========================
-gyro-posmv statistics (comment=same sign as cal/rotate/*ang) (acc_heading_cutoff is 0.015)
-
-ddrange: 349.6016620 to 350.6016556
-(2026/12/16 14:26:24 to 2026/12/17 14:26:23)
-all posmv messages:  (99%)  were good  [using available QC]
-
-(300sec) ensemble heading corrections:
-   288 out of 288   (100%) were good
-statistics of good data:
-   mean N = 601, stddev N =  0.5
-   min  = -0.82, max = -0.54
-   mean = -0.69, stddev = 0.06
-
-
-=== Sonar Pingtype Summary =====
-
-wh300: Triggering command not found
-wh300 BB:  on
-wh300 BT:      off
-
-os38: Triggering not used (CX0,0)
-os38 BB:  on
-os38 NB:  on
-os38 BT:      off
-
-===========================
 
 
 using chrony
 ---------- chronyc tracking ------------
 MS Name/IP address         Stratum Poll Reach LastRx Last sample               
 ===============================================================================
-^* kmroute.km                    3   6   377    17    +35us[  +34us] +/-   36ms
-
-Reference ID: 0A009601, Stratum=4, last offset=-0.000001, RMS offset=0.000025
+WARNING: Chrony has no ntp servers specified
+Reference ID: 00000000, Stratum=0, last offset=0.000000, RMS offset=0.000000
 ------------------------------------------
 
 
-
-------------- pings per ensemble ----------- 
-wh300 recent ping statistics
-
-(2026/12/17 14:26:54) ens = 120.0 sec, 150 pings, (0.80 sec/ping)
-
-os38nb recent ping statistics
-
-(2026/12/17 14:20:57) ens = 300.0 sec, 50 pings, (6.00 sec/ping)
-
-os38bb recent ping statistics
-
-(2026/12/17 14:20:57) ens = 300.0 sec, 50 pings, (6.00 sec/ping)
 
 
 
 
 ---------- uptime ------------
- 14:30:02 up 9 days, 12:56,  1 user,  load average: 0.28, 0.38, 0.39
+ 14:30:03 up 11:32,  1 user,  load average: 0.06, 0.06, 0.02
 ===============================
 figures:  https://currents.soest.hawaii.edu/uhdas_fromships/kilomoana/figs/
 daily report: https://currents.soest.hawaii.edu/uhdas_fromships/kilomoana/daily_report/
@@ -97,11 +41,10 @@ Summary of warnings:
 ______________________
 
 (1) EDAC memory warnings:
-     3 EDAC (memory) errors in last 2 /var/log/syslog
+     2 EDAC (memory) errors in last 2 /var/log/syslog
 (2) wordcount of log/*.warn:
 
-      78 /home/adcp/log/3dayplots_os38nb.warn
-      1 /home/adcp/log/DAS_while_logging.warn
+      33 /home/adcp/log/daily.py.warn
 
 Figures and files:
 
@@ -112,17 +55,17 @@ Gyro logging and backup:
 
 Checking updating of 5-minute plots:
 age (minutes)          filename
-       3      /home/adcp/www/figures/os38nb_lastens.png
-       3      /home/adcp/www/figures/os38bb_lastens.png
-       1      /home/adcp/www/figures/wh300_lastens.png
-       1      /home/adcp/www/figures/ktprof_amp_lastens.png
+   15297      /home/adcp/www/figures/wh300_lastens.png
+   15297      /home/adcp/www/figures/os38nb_lastens.png
+   15297      /home/adcp/www/figures/ktprof_amp_lastens.png
+   15297      /home/adcp/www/figures/os38bb_lastens.png
 
 
 Checking updating of hourly plots:
 age (minutes)          filename
-       4      /home/adcp/www/figures/os38bb_ddaycont.png
-       3      /home/adcp/www/figures/os38nb_ddaycont.png
-       3      /home/adcp/www/figures/wh300_ddaycont.png
+   15297      /home/adcp/www/figures/wh300_ddaycont.png
+   15297      /home/adcp/www/figures/os38bb_ddaycont.png
+   15297      /home/adcp/www/figures/os38nb_ddaycont.png
 
 
 
