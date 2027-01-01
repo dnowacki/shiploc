@@ -1,13 +1,13 @@
-2026/12/30 14:30:01
+2026/12/31 14:30:01
 currents05sr 6.8.0-51-generic (noble "Ubuntu 24.04.1 LTS")
 Current cruise: SR2620     ** is logging **
 
-  os150nb 2026/12/18  22:29:04 to 2026/12/30  14:29:04  (1 min. ago)
-  os38nb 2026/12/18  22:29:07 to 2026/12/30  14:29:04  (1 min. ago)
+  os150nb 2026/12/18  22:29:04 to 2026/12/31  14:29:03  (1 min. ago)
+  os38nb 2026/12/18  22:29:07 to 2026/12/31  14:29:05  (1 min. ago)
 
-approximate lat, lon, depth:    4 8.00503 N  101 18.38735 W   depth=3327
+approximate lat, lon, depth:    4 51.14518 N  102 27.57555 W   depth=3084
 
-link: http://www.google.com/maps/place/4%208.00503N+101%2018.38735W
+link: http://www.google.com/maps/place/4%2051.14518N+102%2027.57555W
 not using zmq publishers, position is from serial GPS
 
 Database time ranges:
@@ -25,32 +25,32 @@ Database time ranges:
 ===========================
 seapath_mgc-seapath_mru statistics (comment=same sign as cal/rotate/*ang)
 
-ddrange: 362.6005593 to 363.6005535
-(2026/12/29 14:24:48 to 2026/12/30 14:24:48)
+ddrange: 363.6009644 to 364.6009586
+(2026/12/30 14:25:23 to 2026/12/31 14:25:23)
 all seapath_mru messages:  (100%)  were good  [using available QC]
 
 (300sec) ensemble heading corrections:
    288 out of 288   (100%) were good
 statistics of good data:
    mean N = 601, stddev N =  0.2
-   min  = -0.10, max = 0.02
-   mean = -0.04, stddev = 0.02
+   min  = -0.09, max = 0.04
+   mean = -0.03, stddev = 0.02
 
 ===========================
 ------ hemisphere statistics ------
 ===========================
 seapath_mgc-hemisphere statistics (comment=same sign as cal/rotate/*ang)
 
-ddrange: 362.6005882 to 363.6005824
-(2026/12/29 14:24:51 to 2026/12/30 14:24:50)
+ddrange: 363.6009933 to 364.6009875
+(2026/12/30 14:25:26 to 2026/12/31 14:25:25)
 all hemisphere messages:  (100%)  were good  [using available QC]
 
 (300sec) ensemble heading corrections:
    288 out of 288   (100%) were good
 statistics of good data:
    mean N = 601, stddev N =  0.2
-   min  = -2.61, max = 6.86
-   mean = 1.28, stddev = 1.62
+   min  = -4.12, max = 9.58
+   mean = 1.48, stddev = 1.52
 
 
 === Sonar Pingtype Summary =====
@@ -76,10 +76,10 @@ using chrony
 ---------- chronyc tracking ------------
 MS Name/IP address         Stratum Poll Reach LastRx Last sample               
 ===============================================================================
-^+ sr-ntp-pool.ucsd.edu          1  10   377   842    +24us[  +24us] +/-  141us
-^* sr-ntp-pool.ucsd.edu          1  10   377   921    +18us[  +26us] +/-  112us
+^+ sr-seapath-mru.ucsd.edu       1  10   377   861   +167ns[-5028ns] +/-  134us
+^* sr-seapath-mgc.ucsd.edu       1   8   377   238  -1808ns[ +371ns] +/-  143us
 
-Reference ID: 647C6426, Stratum=2, last offset=0.000009, RMS offset=0.000019
+Reference ID: 647C6426, Stratum=2, last offset=0.000002, RMS offset=0.000026
 ------------------------------------------
 
 
@@ -87,17 +87,17 @@ Reference ID: 647C6426, Stratum=2, last offset=0.000009, RMS offset=0.000019
 ------------- pings per ensemble ----------- 
 os150nb recent ping statistics
 
-(2026/12/30 14:24:04) ens = 300.0 sec, 273 pings, (1.10 sec/ping)
+(2026/12/31 14:24:04) ens = 300.0 sec, 273 pings, (1.10 sec/ping)
 
 os38nb recent ping statistics
 
-(2026/12/30 14:24:04) ens = 300.0 sec, 100 pings, (3.00 sec/ping)
+(2026/12/31 14:24:05) ens = 300.0 sec, 100 pings, (3.00 sec/ping)
 
 
 
 
 ---------- uptime ------------
- 14:30:02 up 95 days, 23:04,  3 users,  load average: 0.38, 0.34, 0.32
+ 14:30:02 up 96 days, 23:04,  3 users,  load average: 0.34, 0.33, 0.31
 ===============================
 figures:  http://currents.soest.hawaii.edu/uhdas_fromships/ride/figs/
 daily report: http://currents.soest.hawaii.edu/uhdas_fromships/ride/daily_report/
@@ -109,13 +109,7 @@ daily report: http://currents.soest.hawaii.edu/uhdas_fromships/ride/daily_report
 
 
 
-Summary of warnings:
-______________________
 
-(1) wordcount of log/*.warn:
-
-      90 /home/adcp/log/lastensq_os150nb.warn
-      90 /home/adcp/log/lastensq_os38nb.warn
 
 Figures and files:
 
@@ -126,7 +120,7 @@ Gyro logging and backup:
 
 Checking updating of 5-minute plots:
 age (minutes)          filename
-       0      /home/adcp/www/figures/os150nb_lastens.png
+       1      /home/adcp/www/figures/os150nb_lastens.png
        0      /home/adcp/www/figures/os38nb_lastens.png
        0      /home/adcp/www/figures/ktprof_amp_lastens.png
 
