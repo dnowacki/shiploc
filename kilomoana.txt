@@ -1,88 +1,33 @@
-2027/01/01 04:04:00
-currents03km 7.0.0-14-generic (resolute "Ubuntu 26.04.1 LTS")
-Current cruise: km2616-post-A     ** is logging **
-
-  wh300  2027/01/01  03:06:24 to 2027/01/01  04:02:24  (1 min. ago)
-  os38bb 2027/01/01  03:09:24 to 2027/01/01  03:59:30  (4 min. ago)
-  os38nb 2027/01/01  03:09:24 to 2027/01/01  03:59:30  (4 min. ago)
-
-approximate lat, lon, depth:   21 18.90760 N  157 52.64478 W   depth=-2
-
-link: http://www.google.com/maps/place/21%2018.90760N+157%2052.64478W
-not using zmq publishers, position is from serial GPS
-
-Database time ranges:
+2027/01/01 14:30:02
+currents04km 7.0.0-14-generic (resolute "Ubuntu 26.04 LTS")
+no cruise set
+zmq is not enabled. no zmq position.
 
 
---->>>  /media/kmnas/ NOT FOUND (check mounts) <<<---
+--->>>  /disk2/home/data NOT FOUND (check mounts) <<<---
 
 
 
 
 
----- heading correction ----
-
-(heading correction from "posmv")
-===========================
------- posmv statistics ------
-===========================
-gyro-posmv statistics (comment=same sign as cal/rotate/*ang) (acc_heading_cutoff is 0.015)
-
-ddrange:  0.1280678 to  0.1594979
-(2027/01/01 03:04:25 to 2027/01/01 03:49:41)
-all posmv messages:  (100%)  were good  [using available QC]
-
-(300sec) ensemble heading corrections:
-   9 out of 9   (100%) were good
-statistics of good data:
-   mean N = 601, stddev N =  0.0
-   min  = -0.64, max = -0.52
-   mean = -0.58, stddev = 0.04
-
-
-=== Sonar Pingtype Summary =====
-
-wh300: Triggering command not found
-wh300 BB:  on
-wh300 BT:      off
-
-os38: Triggering not used (CX0,0)
-os38 BB:  on
-os38 NB:  on
-os38 BT:      off
-
-===========================
 
 
 using chrony
 ---------- chronyc tracking ------------
 MS Name/IP address         Stratum Poll Reach LastRx Last sample               
 ===============================================================================
-^* kmroute.km                    3   7   377    43    +24us[  +72us] +/-   29ms
+^* kmroute.km                    3   6   377    28    +26us[  +30us] +/-   36ms
 
-Reference ID: 0A009601, Stratum=4, last offset=0.000048, RMS offset=0.000025
+Reference ID: 0A009601, Stratum=4, last offset=0.000004, RMS offset=0.000024
 ------------------------------------------
 
 
-
-------------- pings per ensemble ----------- 
-os38bb recent ping statistics
-
-(2027/01/01 03:54:30) ens = 300.0 sec, 50 pings, (6.00 sec/ping)
-
-wh300 recent ping statistics
-
-(2027/01/01 04:00:24) ens = 120.0 sec, 150 pings, (0.80 sec/ping)
-
-os38nb recent ping statistics
-
-(2027/01/01 03:54:30) ens = 300.0 sec, 50 pings, (6.00 sec/ping)
 
 
 
 
 ---------- uptime ------------
- 04:04:01 up 7 days,  8:59,  3 users,  load average: 0.26, 0.28, 0.26
+ 14:30:04 up 24 days, 12:56,  1 user,  load average: 0.22, 0.36, 0.40
 ===============================
 figures:  https://currents.soest.hawaii.edu/uhdas_fromships/kilomoana/figs/
 daily report: https://currents.soest.hawaii.edu/uhdas_fromships/kilomoana/daily_report/
@@ -99,25 +44,10 @@ Summary of warnings:
 ______________________
 
 (1) EDAC memory warnings:
-     7 EDAC (memory) errors in last 2 /var/log/syslog
-(2) wordcount of log/*.warn:
+     3 EDAC (memory) errors in last 2 /var/log/syslog
+(2) expected backup disk not found:
 
-      16 /home/adcp/log/3dayplots_wh300.warn
-      13 /home/adcp/log/DAS_while_cruise.warn
-      7 /home/adcp/log/DAS_while_cruise.warn.2026-12-31
-      1 /home/adcp/log/DAS_while_logging.warn
-      1 /home/adcp/log/lastfewvec_os38bb.warn
-      1 /home/adcp/log/lastfewvec_os38bb.warn.2026-12-31
-      1 /home/adcp/log/lastfewvec_os38nb.warn
-      1 /home/adcp/log/lastfewvec_os38nb.warn.2026-12-31
-      1 /home/adcp/log/lastfewvec_wh300.warn
-      1 /home/adcp/log/lastfewvec_wh300.warn.2026-12-31
-      1 /home/adcp/log/quick_os38bb.warn
-      1 /home/adcp/log/quick_os38nb.warn
-      1 /home/adcp/log/quick_wh300.warn
-(3) expected backup disk not found:
-
---->>>  /media/kmnas/ NOT FOUND (check mounts) <<<---
+--->>>  /disk2/home/data NOT FOUND (check mounts) <<<---
 
 
 Figures and files:
@@ -129,17 +59,17 @@ Gyro logging and backup:
 
 Checking updating of 5-minute plots:
 age (minutes)          filename
-       4      /home/adcp/www/figures/os38bb_lastens.png
-       4      /home/adcp/www/figures/os38nb_lastens.png
-       1      /home/adcp/www/figures/wh300_lastens.png
-       1      /home/adcp/www/figures/ktprof_amp_lastens.png
+    1250      /home/adcp/www/figures/os38bb_lastens.png
+    1250      /home/adcp/www/figures/wh300_lastens.png
+    1250      /home/adcp/www/figures/os38nb_lastens.png
+    1250      /home/adcp/www/figures/ktprof_amp_lastens.png
 
 
 Checking updating of hourly plots:
 age (minutes)          filename
-       4      /home/adcp/www/figures/wh300_ddaycont.png
-       4      /home/adcp/www/figures/os38bb_ddaycont.png
-       4      /home/adcp/www/figures/os38nb_ddaycont.png
+    1250      /home/adcp/www/figures/os38bb_ddaycont.png
+    1250      /home/adcp/www/figures/os38nb_ddaycont.png
+    1250      /home/adcp/www/figures/wh300_ddaycont.png
 
 
 
